@@ -1,5 +1,7 @@
 # HSMA-7 Module TODO: TODO
 
+> **Template note:** Be sure to click "Include all branches" which using this template. This ensures the `gh-pages` branch is present. If not, the GitHub action will run and raise an error that there is no `gh-pages` branch. This can be resolved locally by running the following from the terminal: `quarto publish gh-pages slides/slides.qmd`. After that, you will no longer encounter this issue. Please remove this note when using the template.
+
 **You can view the slides for this module at: <TODO: GitHub pages URL>**
 
 ![](slides/template/banner_hq.png)

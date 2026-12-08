@@ -1,4 +1,4 @@
-# HSMA-7 Module 1F: Plotting in Python
+# HSMA-7 Module TODO: TODO
 
 **You can view the slides for this module at: <TODO: GitHub pages URL>**
 

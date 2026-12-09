@@ -82,6 +82,10 @@ TODO: Slide content
 
 
 
+## Slide title {.slide data-menu-title="Slide title for table of contents"}
+<!-- Use data-menu-title if you want to have the same title across multiple slides. You can then set unique titles using data-menu-title so the table of contents is still informative and not repetitive. -->
+
+
 # Exercise 1
 
 
